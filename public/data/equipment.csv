@@ -1,0 +1,21 @@
+id,sensorId,name,category,location,installationDate,usageHours,lastMaintenanceDate,status,manufacturer
+ eq-001 ,sns_101,Air Handler 001,HVAC System,Rooftop,2020-01-15,6500,2025-05-15,Attention,DemoWorks
+EQ002,SNS102,Passenger Lift 002,Elevator,Floor 2,2020-01-15,2710,2026-05-10,Operational,DemoWorks
+EQ003,SNS103,Pressure Pump 003,Water Pump,Basement,2020-01-15,3020,2026-05-10,Operational,DemoWorks
+EQ004,SNS104,Backup Generator 004,Generator,Block A,2020-01-15,3330,2026-05-10,Operational,DemoWorks
+EQ005,SNS105,Distribution Panel 005,Electrical Panel,Utility Room,2020-01-15,3640,2026-05-10,Operational,DemoWorks
+EQ006,SNS106,Compressor 006,Air Compressor,Rooftop,2020-01-15,3950,2026-05-10,Operational,DemoWorks
+EQ007,SNS107,Sprinkler Controller 007,Fire Safety System,Floor 1,2020-01-15,4260,2026-05-10,Operational,DemoWorks
+EQ008,SNS108,Exhaust Fan 008,Ventilation System,Floor 2,2020-01-15,4570,2026-05-10,Operational,DemoWorks
+EQ009,SNS109,Air Handler 009,HVAC System,Basement,2020-01-15,4880,2026-05-10,Operational,DemoWorks
+EQ010,SNS110,Passenger Lift 010,Elevator,Block A,2020-01-15,5190,2026-05-10,Operational,DemoWorks
+EQ011,SNS111,Pressure Pump 011,Water Pump,Utility Room,2020-01-15,5500,2026-05-10,Operational,DemoWorks
+EQ012,SNS112,Backup Generator 012,Generator,Rooftop,2020-01-15,5810,2026-05-10,Operational,DemoWorks
+EQ013,SNS113,Distribution Panel 013,Electrical Panel,Floor 1,2020-01-15,6120,2026-05-10,Operational,DemoWorks
+EQ014,SNS114,Compressor 014,Air Compressor,Floor 2,2020-01-15,6430,2026-05-10,Operational,DemoWorks
+EQ015,SNS115,Sprinkler Controller 015,Fire Safety System,Basement,2020-01-15,6740,2026-05-10,Operational,DemoWorks
+EQ016,SNS116,Exhaust Fan 016,Ventilation System,Block A,2020-01-15,7050,2026-05-10,Operational,DemoWorks
+EQ017,SNS117,Air Handler 017,HVAC System,Utility Room,2020-01-15,7360,2026-05-10,Operational,DemoWorks
+EQ018,SNS118,Passenger Lift 018,Elevator,Rooftop,2020-01-15,7670,2026-05-10,Operational,DemoWorks
+EQ019,SNS119,Pressure Pump 019,Water Pump,Floor 1,2020-01-15,7980,2026-05-10,Operational,DemoWorks
+EQ020,SNS120,Backup Generator 020,Generator,Floor 2,2020-01-15,8290,2026-05-10,Operational,DemoWorks
